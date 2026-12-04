@@ -24,7 +24,7 @@ mean the same thing, because each event is compared only with people who compete
 
 The comparison uses the official [WCA results export](https://www.worldcubeassociation.org/export/results):
 every competitor with an official result in the event from the **two years** up to the export
-date. That's tens of thousands of people for the popular events (about 91,000 for 3x3x3) and
+date. That's tens of thousands of people for the popular events (about 92,000 for 3x3x3) and
 over a thousand even for the rarest ones.
 
 The app ships with a small summary of those results, so it works offline. The summary keeps
@@ -33,7 +33,7 @@ It's rebuilt from the latest export each month, so the two years move on with it
 shows the dates it covers under the scores.
 
 > This information is based on competition results owned and maintained by the World Cube
-> Association, published at <https://worldcubeassociation.org/results> as of October 11, 2026.
+> Association, published at <https://worldcubeassociation.org/results> as of December 4, 2026.
 
 ---
 
